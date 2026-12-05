@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img" aria-labelledby="title desc">
+<title id="title">怀森的 GitHub 足迹</title><desc id="desc">5 个公开原创项目，累计 0 个星标。更新于 2026-12-05。</desc>
+<rect x="1" y="1" width="798" height="178" rx="12" fill="#f6f5f3" stroke="#ddd9d2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,Microsoft YaHei,sans-serif">
+<text x="34" y="44" fill="#656d76" font-size="14">把想法做出来，也把过程留下来。</text>
+<text x="34" y="102" fill="#24292f" font-size="36" font-weight="600">5</text>
+<text x="88" y="100" fill="#656d76" font-size="16">公开项目</text>
+<path d="M246 67V111" stroke="#ddd9d2"/>
+<text x="282" y="102" fill="#24292f" font-size="36" font-weight="600">0</text>
+<text x="336" y="100" fill="#656d76" font-size="16">项目获星</text>
+<text x="34" y="151" fill="#656d76" font-size="12">公开原创仓库 · 不含主页仓库与 Fork · 更新于 2026-12-05</text>
+</g></svg>

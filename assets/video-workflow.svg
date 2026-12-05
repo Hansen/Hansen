@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">数字人口播视频流程示意</title><desc id="desc">文案或录音、Fish Audio 配音、飞影数字人视频。</desc>
+<rect width="1280" height="800" fill="#e7e4de"/>
+<g fill="#292927" font-family="Arial,PingFang SC,Microsoft YaHei,sans-serif">
+<text x="70" y="115" font-size="25" letter-spacing="4">VOICE → VIDEO</text><text x="70" y="215" font-size="58" font-weight="600">从一句话，到一段视频。</text>
+<text x="70" y="278" font-size="27" fill="#66635d">Fish Audio × 飞影 · 流程示意</text>
+<g fill="#f5f3ef" stroke="#b7b2a9"><rect x="70" y="380" width="300" height="190" rx="18"/><rect x="490" y="380" width="300" height="190" rx="18"/><rect x="910" y="380" width="300" height="190" rx="18"/></g>
+<text x="105" y="435" font-size="20" fill="#898277">01 / INPUT</text><text x="105" y="511" font-size="36">文案 / 录音</text>
+<text x="525" y="435" font-size="20" fill="#898277">02 / VOICE</text><text x="525" y="511" font-size="36">声音与配音</text>
+<text x="945" y="435" font-size="20" fill="#898277">03 / VIDEO</text><text x="945" y="511" font-size="36">数字人口播</text>
+<text x="410" y="489" font-size="38">→</text><text x="830" y="489" font-size="38">→</text>
+<text x="70" y="700" font-size="25" fill="#66635d">把重复的制作步骤，整理成可复用的 Skill。</text>
+</g></svg>

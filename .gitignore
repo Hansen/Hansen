@@ -1,0 +1,8 @@
+.DS_Store
+preview/
+scripts/render_preview.cjs
+scripts/preview-template.html
+VERIFICATION.md
+DELIVERY.md
+__pycache__/
+*.pyc
